@@ -2,7 +2,7 @@
   "id": "channels",
   "package_id": "urn:uuid:e793c096-4179-47b0-9620-7b86b710888d",
   "name": "Channels",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Send Möbius notifications and your agents' posts, like release notes, to Slack, Discord, ntfy or any webhook.",
   "author": "alenbrkic-cod",
   "license": "MIT",
